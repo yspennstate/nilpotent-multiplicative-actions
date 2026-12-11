@@ -1,0 +1,20 @@
+Sizes=(16, 512, 8192, 65536, 262144), identity sizes=(1, 2, 3, 4, 6, 12, 64, 513), moduli=(2, 3), seed=none (exhaustive)
+Exact inclusion-exclusion identities passed: 128
+N=    16 empirical coordinate-shift l1 distances [1.625, 1.75, 1.0, 1.375]
+N=   512 empirical coordinate-shift l1 distances [1.421875, 1.53125, 1.0, 1.3359375]
+N=  8192 empirical coordinate-shift l1 distances [1.138427734375, 1.230712890625, 1.0, 1.33349609375]
+N= 65536 empirical coordinate-shift l1 distances [1.04046630859375, 1.12176513671875, 1.0, 1.333343505859375]
+N=262144 empirical coordinate-shift l1 distances [0.9931716918945312, 1.0683670043945312, 1.0, 1.3333358764648438]
+UT(3,F_2) exact direct-product checks=512
+UT(3,F_2) N=    16 L2 distance to predicted limit=0.324425240
+UT(3,F_2) N=   512 L2 distance to predicted limit=0.112717670
+UT(3,F_2) N=  8192 L2 distance to predicted limit=0.035209604
+UT(3,F_2) N= 65536 L2 distance to predicted limit=0.013558356
+UT(3,F_2) N=262144 L2 distance to predicted limit=0.007099446
+UT(3,F_3) exact direct-product checks=1728
+UT(3,F_3) N=    16 L2 distance to predicted limit=0.257016879
+UT(3,F_3) N=   512 L2 distance to predicted limit=0.191148913
+UT(3,F_3) N=  8192 L2 distance to predicted limit=0.152937527
+UT(3,F_3) N= 65536 L2 distance to predicted limit=0.129328911
+UT(3,F_3) N=262144 L2 distance to predicted limit=0.117019144
+All checks passed.
