@@ -91,9 +91,14 @@ translated boxes. Lemma~\ref{lem:law} is proved in Section~\ref{sec:law} and The
 Section~\ref{sec:proof}.
 
 The proof identifies the limit in terms of F{\o}lner limits, see \eqref{eq:limit}. For commuting actions it gives a
-second proof of \cite[Theorem~1.1]{CKT}. For a single action $S_n=T^{\Omega(n)}$ more is known: Bergelson and Richter
+second proof of \cite[Theorem~1.1]{CKT}. With one added polynomial iterate $T^{p(n)}$ and several commuting
+finitely generated multiplicative actions, norm convergence is proved in \cite[Theorem~1.1]{ShPoly}, which is the case
+$k=1$ of \cite[Conjecture~1.5]{CKT}; the primes are grouped there by the tuple of maps they induce, as here. For a single action $S_n=T^{\Omega(n)}$ more is known: Bergelson and Richter
 proved that $\frac1N\sum_{n\le N}F(T^{\Omega(n)}x)$ converges for every continuous $F$ and every point $x$ of a uniquely
-ergodic system \cite{BR}, and Loyd showed that pointwise convergence fails in non-atomic ergodic systems \cite{Lo}.
+ergodic system \cite{BR}, and Loyd showed that pointwise convergence fails in non-atomic ergodic systems \cite{Lo}. For the double averages
+$\frac1N\sum_{n\le N}F(T^{\Omega(n)}x)\,G(T^{2\Omega(n)}x)$ of \cite[Problem~1.4]{CKT}, Shmalo~\cite{ShDiv} gives a
+minimal uniquely ergodic homeomorphism and a point at which they diverge, so the $L^2$ convergence of
+Theorem~\ref{thm:main} has no counterpart at every point for continuous functions, even in a uniquely ergodic system.
 
 For additive actions of nilpotent groups, Liu proved norm convergence of multiple averages along generalized
 polynomials for measure-preserving actions of finitely generated virtually nilpotent groups \cite[Theorem~1.1]{Li},
@@ -440,6 +445,14 @@ K.~Matom\"aki and M.~Radziwi\l\l, \emph{Multiplicative functions in short interv
 \bibitem{MT}
 K.~Matom\"aki and J.~Ter\"av\"ainen, \emph{On the M\"obius function in all short intervals}, J.\ Eur.\ Math.\ Soc.\
 \textbf{25} (2023), 1207--1225; arXiv:1911.09076.
+
+\bibitem{ShDiv}
+Y.~Shmalo, \emph{Divergence of double ergodic averages along the number of prime factors}, Zenodo (2026).
+\url{https://doi.org/10.5281/zenodo.25105723}
+
+\bibitem{ShPoly}
+Y.~Shmalo, \emph{Norm convergence of ergodic averages with one polynomial iterate and several multiplicative actions}, Zenodo (2026).
+\url{https://doi.org/10.5281/zenodo.25106840}
 
 \bibitem{Te}
 G.~Tenenbaum, \emph{Moyennes effectives de fonctions multiplicatives complexes}, Ramanujan J.\ \textbf{44} (2017),
