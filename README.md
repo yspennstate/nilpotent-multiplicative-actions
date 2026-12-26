@@ -12,7 +12,7 @@ A multiplicative action on a probability space is finitely generated if its maps
 
 ## Files
 
-- `nilpotent-multiplicative-actions.tex`, `nilpotent-multiplicative-actions.pdf`: the paper.
+- `nilpotent-multiplicative-actions.tex`, [`nilpotent-multiplicative-actions.pdf`](nilpotent-multiplicative-actions.pdf): the paper.
 - `check_prime_counts.py`: checks with Python 3 and its standard library. It verifies the Möbius identity in the proof of Lemma 2.1 exactly for a partition of the primes into four classes, prints the distance between the law of the class counts and its translates by unit vectors, and compares the averages for two actions generating the Heisenberg group over Z/2Z and Z/3Z with the limit given in the proof.
 - `CHECK.log`: the output of `python3 check_prime_counts.py`.
 
